@@ -1,19 +1,18 @@
-# Meeting Minutes 1
 
-## Date/Location/Time
+# Date/Location/Time
 ***
 05-09-2024, JU-CSE-Lab203, 11:25 AM - 11:54 AM
 
-## Attendees: 
+# Attendees: 
 ***
 Mahiyat Tanzim(MT),Taufiq Islam, S.I.M Adnan(SIA) Snigdha Rahman(SR),Abrar Hammem(AB), Soad Anam(SA)
 
-## Decisions
+# Decisions
 ***
 * The programming “Java Script” language will be used in project
 * The framework “React.js” will be used for front-end & ‘Node.js’ will be used for back-end.
 
-## Actions
+# Actions
 ***
 | Action    | Member    | Deadline  |
 |-----------|-----------|-----------|
