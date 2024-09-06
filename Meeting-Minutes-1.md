@@ -5,7 +5,7 @@
 
 # Attendees: 
 ***
-Mahiyat Tanzim(MT),Taufiq Islam(TI), S.I.M Adnan(SIA) Snigdha Rahman(SR),Abrar Hammem(AH), Soad Anam(SA)
+Mahiyat Tanzim(MT), Taufiq Islam(TI), S.I.M Adnan(SIA), Snigdha Rahman(SR), Abrar Hammem(AH), Soad Anam(SA)
 
 # Decisions
 ***
