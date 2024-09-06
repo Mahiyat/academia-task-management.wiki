@@ -2,11 +2,11 @@
 
 ## Date/Location/Time
 ***
-05-09-2024,JU-CSE-Lab203, 11:25 AM - 11:54 AM
+05-09-2024, JU-CSE-Lab203, 11:25 AM - 11:54 AM
 
 ## Attendees: 
 ***
-Mahiyat Tanzim(MT),Taufiq Islam, S.I.M.Adnan(SIA) Snigdha Rahman(SR),Abrar Hammem(AB), Soad Anam(SA)
+Mahiyat Tanzim(MT),Taufiq Islam, S.I.M Adnan(SIA) Snigdha Rahman(SR),Abrar Hammem(AB), Soad Anam(SA)
 
 ## Decisions
 ***
