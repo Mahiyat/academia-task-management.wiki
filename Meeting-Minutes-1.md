@@ -15,10 +15,9 @@ Mahiyat Tanzim(MT),Taufiq Islam, S.I.M.Adnan(SIA) Snigdha Rahman(SR),Abrar Hamme
 
 ## Actions
 ***
-| Action    | Member    | Deadline  |
-|-----------|-----------|-----------|
-| Create GitHub repository & 
-Add member | MT | 07-09-24 |
+| Action               | Member    | Deadline  |
+|----------------------|-----------|-----------|
+| Create GitHub repository & Add member | MT | 07-09-24 |
 | Wiki SRS upload | AH | 10-09-24 |
 | Wiki ‘Meeting Minutes’ upload | SR |08-09-24  |
 | Coding Standards(exploring) | MT, SIA, SA | 09-09-24 |
