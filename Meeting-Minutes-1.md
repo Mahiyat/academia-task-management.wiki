@@ -6,6 +6,11 @@
 # Attendees: 
 ***
 Mahiyat Tanzim(MT), Taufiq Islam(TI), S.I.M Adnan(SIA), Snigdha Rahman(SR), Abrar Hammem(AH), Soad Anam(SA)
+### Meeting Chair:
+MT
+### Meeting Munites:
+SR
+
 
 # Decisions
 ***
