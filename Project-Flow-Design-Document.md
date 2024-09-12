@@ -7,4 +7,5 @@ Contents to be added soon................................
 # Assets
 
 * Logo of the Application
+[[assets/logo.png]]
 * Background image for kanban board
