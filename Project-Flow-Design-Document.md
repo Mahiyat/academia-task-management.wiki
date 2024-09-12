@@ -5,7 +5,7 @@ Contents to be added.
 ## Project Title
 ***
 ### Academia Class and Exam Tracking System
- ![Short_Logo](assets\logo_short.png)
+ ![Short_Logo](assets/logo_short.png)
 
 ## Team Details
 ***
