@@ -5,7 +5,7 @@ Contents to be added.
 ## Project Title
 ***
 ### Academia Class and Exam Tracking System
- ![Short_Logo](assets\logo_short.png)
+ ![Short_Logo](assets/logo_short.png)
 
 ## Team Details
 ***
@@ -15,6 +15,10 @@ Contents to be added.
 * Taufiq Islam (Roll: 384)
 * Md. Soad Anam (Roll: 385)
 * Abrar Hameem (Roll: 398)
+
+Batch 49
+Department of Computer Science & Engineering
+Jahangirnagar University, Bangladesh
 
 
 # User Interface
