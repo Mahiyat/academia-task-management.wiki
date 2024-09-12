@@ -64,6 +64,7 @@ Automatically generates detailed reports on teacher performance, with AI-driven 
 ### 12. Messaging System
 A communication tool that fosters collaboration between faculty members, exam committees, and administrators, enhancing teamwork and information sharing.
 
+![Kanban Board](resources/images/kanban.jpg)
 # Project Flow Screen and Flow
 ![Project Flow Teacher](resources/images/project_flow.png "Project Flow from Teacher's Perspective")
 
