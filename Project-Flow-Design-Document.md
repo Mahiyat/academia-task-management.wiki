@@ -1,6 +1,6 @@
 Contents to be added.
 
-# Titla and Team Details
+# Title and Team Details
 ***
 ## Project Title
 ***
