@@ -19,7 +19,8 @@ Contents to be added.
 
 # User Interface
 
-Contents to be added soon................................
+![Dashboard UI](academia-task-management.wiki\assets\UI.png)
+This is the Dashboard for the chairman of the department to see an overview of the all active semesters in the department.
 
 # Assets
 
