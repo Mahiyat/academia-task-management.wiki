@@ -1,5 +1,22 @@
 Contents to be added.
 
+# Titla and Team Details
+***
+## Project Title
+***
+### Academia Class and Exam Tracking System
+ ![Short_Logo](assets\logo_short.png)
+
+## Team Details
+***
+* Mahiyat Tanzim (Roll: 361)
+* Snigdha Rahman (Roll: 360)
+* S.I.M. Adnan (Roll: 378)
+* Taufiq Islam (Roll: 384)
+* Md. Soad Anam (Roll: 385)
+* Abrar Hameem (Roll: 398)
+
+
 # User Interface
 
 [[assets/UI.png]]
