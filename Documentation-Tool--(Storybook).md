@@ -82,6 +82,26 @@ Storybook works by rendering stories for each component. A "story" is a represen
 3. **Run Storybook:** Now, when we run `npm run storybook`, the Button component and its stories will appear in the Storybook UI. `tags: ['autodocs'],` in `Button.stories.js` will automatically generate a documentation file for `Button.jsx` in storybook.
 [[assets/storybook.png]]
 
+4. **Add jsdoc in storybook:** We can also add Jsdoc comments in storybook. We can add the comments before the component function and it will show in the browser.
+    ```javascript
+    import React from 'react';
+
+    /**
+    * This is a button
+    */
+
+    const Button = ({ label, onClick }) => {
+        return (
+            <button onClick={onClick}>
+            {label}
+            </button>
+        );
+    };
+
+    export default Button;
+    ```
+[[assets/storybook2.png]]
+
 
 # Advantages and Disadvantages of Storybook
 ***
