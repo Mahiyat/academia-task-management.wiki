@@ -38,7 +38,8 @@
      - 3.2.4 [Software Quality Attributes](#software-quality-attributes)
 
 --- -->
-'To download the SRS, click the button below. This will download the Software Requirements Specification (SRS) document in PDF format.'
+To download the SRS, click the button below. This will download the Software Requirements Specification (SRS) document in PDF format.
+<br>
 <a href="assets/documents/Academic_Activity_Management_System_SRS.pdf" download>
   <button>Download SRS</button>
 </a>
