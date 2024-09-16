@@ -43,7 +43,7 @@ To view the SRS, click the button below. This will let you view the Software Req
 <!-- <a href="resources/documents/Academic_Activity_Management_System_SRS.pdf">
   <button>Download SRS</button>
 </a> -->
-[View SRS PDF](resources/documents/Academic_Activity_Management_System_SRS.pdf)
+[View SRS PDF](https://github.com/Mahiyat/academia-task-management/blob/main/resources/documents/Academic_Activity_Management_System_SRS.pdf)
 
 
 ## 1. Introduction <a name="introduction"></a>
