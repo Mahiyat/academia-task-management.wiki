@@ -60,16 +60,47 @@ Key risks include data security, authentication, scalability, usability, and com
 ## 2. Overall Description <a name="overall-description"></a>
 ### 2.1 User Classes and Characteristics <a name="user-classes-and-characteristics"></a>
 #### 2.1.1 Superadmin <a name="superadmin"></a>
-- Manages access control and permissions for the system.
+* Characteristics
+    * A member related to the department
+    * Can be either a teacher, current student, or alumni of the department
+* Roles
+    * Manages access control
+    * Manages user permission
 
-    #### 2.1.2 Department Chairman <a name="department-chairman"></a>
-- Oversees semester progress, assigns exam committees, and tracks teacher performance.
+#### 2.1.2 Department Chairman <a name="department-chairman"></a>
+* Characteristics
+    * Primary spokesperson for department faculty, staff, and students
+    * Represents the central administration to department members
+    * Implements university policies and directives in the department
+    * Gets changed after three years
+* Roles
+    * Oversees all semester progress
+    * Assigns exam committees and monitors them
+    * Tracks the performance of teachers
 
 #### 2.1.3 Exam Committee <a name="exam-committee"></a>
-- Manages course teacher assignments and monitors semester progress.
+* Characteristics
+    * Consists of three members, one of them being assigned the exam committee chairman
+    * Carries out examinations in smooth manner 
+    * Keeps the record of each and every issue related to the examination
+    * Gets changed after a year
+* Roles
+    * Assigns course teachers
+    * Monitors the progress of courses under the semester
+    * Uploads the academic calendar to the system
 
 #### 2.1.4 Course Teacher <a name="course-teacher"></a>
-- Plans, teaches, and tracks class performance, ensuring course completion.
+* Characteristics
+    * Has expertise in the assigned courses
+    * Teaches the students
+    * Takes exams and evaluates students' performance
+    * Manages classroom
+    * Completes the course within the given time
+    * Retires after the age of 65
+* Roles
+    * Plans activities like taking classes and tutorials as per course schedule and academic calendar
+    * Tracks own academic performance
+    * Reports issues
 
 ### 2.2 User Needs <a name="user-needs"></a>
 #### 2.2.1 Superadmin Needs <a name="superadmin-needs"></a>
