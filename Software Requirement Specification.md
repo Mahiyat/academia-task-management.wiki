@@ -1,4 +1,4 @@
-# Software Requirements Specification (SRS) for Academia: Class and Exam Tracking System
+<!-- # Software Requirements Specification (SRS) for Academia: Class and Exam Tracking System
 
 **Prepared by:**
 - Mahiyat Tanzim (Roll: 361)
@@ -37,7 +37,7 @@
      - 3.2.3 [Security Requirements](#security-requirements)
      - 3.2.4 [Software Quality Attributes](#software-quality-attributes)
 
----
+--- -->
 
 ## 1. Introduction <a name="introduction"></a>
 ### 1.1 Purpose <a name="purpose"></a>
