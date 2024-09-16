@@ -209,35 +209,182 @@ crashing.
 
 ## 3. Requirements <a name="requirements"></a>
 ### 3.1 Functional Requirements <a name="functional-requirements"></a>
-1. As a department chairman, I want to assign an exam committee for semesters, so that I can ensure proper faculty management for exam supervision.
+1. As a **department chairman**, I want to assign an exam committee for semesters, so that I can ensure proper faculty management for exam supervision.
 
     - Success:  
         - The department chairman is presented with an intuitive browser window displaying a list of faculty members.  
         - By simply clicking on the names of available teachers, the chairman can easily assemble the exam committee.  
         - Any teacher who is already assigned to another exam committee or is unavailable will have their name grayed out, ensuring there’s no confusion or double-booking.  
         - Once the selection is complete, a confirmation message appears, and all selected members are instantly notified with their exam duties.  
-
-    - Failure:  
-      Display message:
+    - Failure: Display message:
       - "Assignment failed – invalid user selected."
       - "Notification failed – please try again."
       - "System error – cannot assign committee at the moment."  
       <br>
-
-2. As a department chairman, I want to view semester progress, so that I can monitor how courses are advancing throughout the academic term.
+2. As a **department chairman**, I want to view semester progress, so that I can monitor how courses are advancing throughout the academic term.
     - Success:
       -  The system displays the progress of active and running semesters using real-time, accurate
       data.
       -  Each semeter’s progress is represented as a percentage, visualized through intuitive progress
       bars (e.g., "Course A: 23% complete").
       -  The data is dynamically updated, ensuring the chairman always has the most up-to-date information.
-
-    - Failure:   Display message -  
+    - Failure: Display message -  
       - "Unable to load semester data."  
       - "Course data missing."  
       - "System error – Please try again later."  
-      - "Some data are missing, please reload." in case of partial loading
+      - "Some data are missing, please reload." in case of partial loading  
       <br>
+3. As a **department chairman**, I want to track the performance of course teachers, so that I can evaluate teaching effectiveness based on course expectations.
+    - Success:
+      - Comparison between the number of classes taken with the number of classes expected of specific
+      teacher on specific courses is shown using line plots.
+      - The line plots of number of classes taken and number of classes expected are differentiated
+      using two separate colors (e.g. blue and orange).
+      - Comparison between the number of classes of different courses taken by a specific course teacher
+      is shown using bar plots of different colors.
+      - Comparison between number of classes and tutorials of the courses in a specific semester is
+      shown using bar plots.
+      - The bar plots of number of classes and number of tutorials have different colors (e.g. blue and
+      purple).
+    - Failure: Display message -  
+      - "Unable to load semester data."
+      - "Course data missing."
+      - "System error – Please try again later."  
+      <br>
+
+4. As a member of the **Exam Committee**, I want to assign teachers to courses so that teachers canaccess their assigned courses.
+    - Success:
+      - The system displays a list of available teachers and courses.
+      - Notifications are sent to teachers about their assigned courses.
+      - A confirmation message "Course assignment successful" is displayed upon completion.
+      - Assigned courses are reflected in the teacher’s dashboard.
+    - Failure: Display message -
+      - "Unable to assign teachers."
+      - "No available teachers found for the selected courses."
+      - "System error – please try again later."  
+      <br>
+5. As a member of the **Exam Committee**, I want to view a detailed semester progress overview so that I can effectively monitor the advancement of all courses throughout the academic term.
+    - Success:
+      - At the top of the screen, a progress bar shows the overall semester progress (e.g., 60% complete).
+      - Below the overall progress, each course’s progress is displayed individually using course-specific
+      progress bars. These bars use different colors to indicate completion rates (e.g., green for >80%,
+      yellow for 40-80%, red for <40%).
+      - When a committee member clicks on any course’s progress bar, they are taken to a detailed view
+      of that course, showing finer details such as assignment completion rates and lecture coverage.
+      - All progress data are updated in real time.
+    - Failure: Display message -
+      - "Unable to load semester progress overview."
+      - "Course data missing or incomplete."
+      - "System error – please try again later."  
+      <br>
+6. As a **course teacher**, I want to view my dashboard with upcoming events, academic calendars, and course schedules so that I can plan my activities accordingly.
+    - Success:
+      - The dashboard loads with the schedule of all the classes and exams of different semesters for
+      the week.
+      - Academic calendar can be viewed from the dashboard.
+      - Upcoming events/meetings along with event changes are highlighted and categorized by urgency.
+    - Failure: Display message -
+      - "Unable to load dashboard data."
+      - "Schedule information missing."
+      - "Academic calendar unavailable."
+      - System error – please try again later."  
+      <br>
+
+7. As a **course teacher**, I want to view an overview of my classes and tutorials so that I can ensure I am
+staying on track with the course requirements and student progress.
+    - Success:
+      - The system displays an up-to-date overview of classes and tutorials, reflecting accurate course
+      data.
+      - Upon entering the page, the following information is shown:
+        - Course details (name, code, etc.).
+        - Expected number of classes and the number of classes already conducted for the course.
+        - Expected number of tutorials and the number of tutorials already conducted.
+        - Progress status displayed as a qualitative indicator (Very bad, Bad, Good, Very good,
+        Excellent) based on the percentage of completed classes and tutorials.
+      - A pie chart is shown, visually representing the distribution of tasks on the Kanban board:
+        - Categories for the number of "To Do," "Doing," and "Done" cards are displayed, providing a quick overview of task progress for the respective course.
+    - Failure: Display message -
+      - "Unable to load class and tutorial overview."
+      - "No course data available."
+      - "System error – unable to retrieve progress chart."  
+      <br>
+
+8. As a **course teacher**, I want to use a visual, drag-and-drop Kanban board to manage my course activities so that I can stay organized, reduce stress, and ensure that all my responsibilities are completed on time.
+    - Success:
+      - Tasks are created, updated, and moved easily across the Kanban board, providing a clear and
+      visual overview of the progress.
+      - Deadlines are assigned to tasks to ensure timely completion.
+      - Color-coded labels (red, orange, yellow, green, purple, blue) immediately indicate priority,
+      ensuring quick identification of high-priority tasks.
+      - Tasks are grouped into three categories (Class, Tutorial, and Others), which helps to efficiently
+      organize and manage different aspects of a course.
+      - Each card has a description section for quick notes, allowing to jot down important details or
+      reminders to keep the tasks clear.
+      - A notification system acts as a reminder for upcoming deadlines or overdue tasks, ensuring to
+      never fall behind.
+    - Failure: Display message -
+      - "Unable to update task."
+      - "Task creation failed."
+      - "System error – unable to load Kanban board."  
+      <br>
+9. As a **course teacher**, I want to receive AI-driven, intelligent workflow suggestions so that I can complete pending tasks efficiently, minimize delays, and stay on top of my responsibilities without feelingoverwhelmed.
+    - Success:
+      - The AI system provides intelligent and personalized workflow suggestions based on the specific
+      pending tasks, helping to prioritize them effectively.
+      - Suggestions are displayed in order of urgency and impact, with clear, actionable steps to ensure
+      timely task completion.
+      - If a task is updated after a suggestion is generated, the system dynamically updates the workflow
+      suggestion based on the latest task status.
+      - If no new suggestion is generated (button not clicked or the previous suggestion is still active),
+      the current suggestion remains unchanged and has no impact on the task.
+      - Suggestions are provided based on minimizing delay or lateness of task completion.
+    - Failure: Display message -
+      - "Unable to generate workflow suggestions."
+      - "No pending tasks to suggest workflows for."
+      - "System error – please try again later."  
+      <br>
+10. As a **course teacher**, I want to track my own performance, so that I can evaluate how well I am meeting course expectations.
+    - Success:
+      - Comparison between the number of classes taken with the expected number of classes per month
+      is shown using line plots.
+      - The line plots of number of classes taken and number of classes expected are differentiated
+      using two separate colors (e.g. blue and orange).
+      - Comparison between the number of classes and tutorials taken so far for different courses is
+      shown using bar plots.
+      - The bar plots of number of classes and number of tutorials have different colors (e.g. blue and
+      purple).
+    - Failure: Display message -
+      - "Unable to load semester data."
+      - "Course data missing."
+      - "System error – Please try again later."  
+      <br>
+11. As a **course teacher**, I want to get AI-generated detailed performance reports so that I can observe my course progress and gain actionable insights and recommendations.
+    - Success:
+      - The report contains descriptions of all the graphs present in the performance tracking section.
+      - AI-driven insights based on the analysis of the performance graphs helps suggest better workflow
+      and where to pay attention to in terms of courses.
+      - The reports are available in various formats (e.g., PDF, Docs file).
+      - The system offers a summary of key findings and recommendations.
+    - Failure: Display message -
+      - "Unable to generate report."
+      - "Error loading report data."
+      - "AI analysis failed – please try again later."
+      - "System error – please try again later."  
+      <br>
+12. As a **course teacher**, I want to send messages to the Department Chairman or Exam Committee to report any academic-related issues, so that I can quickly address problems affecting my teaching.
+    - Success:
+      - The message is sent successfully, and the sender receives a confirmation.
+      - The message is timestamped, indicating when it was sent.
+      - A copy of the sent message is saved in the "Sent" folder for future reference.
+      - A real-time alert is provided to the recipient once the message is sent.
+    - Failure: Display message -
+      - "Message failed to send."
+      - "Recipient not available."
+      - "System error – unable to send message. Please try again later."  
+      <br>
+
+
+
 
 
 
