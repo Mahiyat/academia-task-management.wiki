@@ -41,7 +41,7 @@
 
 ## 1. Introduction <a name="introduction"></a>
 ### 1.1 Purpose <a name="purpose"></a>
-The purpose of this SRS is to define the functional and non-functional requirements for the Academia Class and Exam Tracking System. The system aims to streamline academic activities such as scheduling, performance tracking, and course management.
+The purpose of this Software Requirement Specification (SRS) document is to define the functional and non-functional requirements for the academic activity management system, named Academia. This system aims to streamline and manage the academic activities of a specific department of a university, by providing tools for class scheduling, performance tracking, course management, and exam committee assignments.
 
 ### 1.2 Intended Audience <a name="intended-audience"></a>
 The audience for this document includes developers, testers, business analysts, project managers, system architects, and institutional stakeholders.
