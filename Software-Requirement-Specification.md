@@ -38,7 +38,10 @@
      - 3.2.4 [Software Quality Attributes](#software-quality-attributes)
 
 --- -->
-
+'To download the SRS, click the button below. This will download the Software Requirements Specification (SRS) document in PDF format.'
+<a href="assets/documents/Academic_Activity_Management_System_SRS.pdf" download>
+  <button>Download SRS</button>
+</a>
 ## 1. Introduction <a name="introduction"></a>
 ### 1.1 Purpose <a name="purpose"></a>
 The purpose of this Software Requirement Specification (SRS) document is to define the functional and non-functional requirements for the academic activity management system, named Academia. This system aims to streamline and manage the academic activities of a specific department of a university, by providing tools for class scheduling, performance tracking, course management, and exam committee assignments.
