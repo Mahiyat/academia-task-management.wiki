@@ -43,9 +43,8 @@ To view the SRS, click the button below. This will let you view the Software Req
 <!-- <a href="resources/documents/Academic_Activity_Management_System_SRS.pdf">
   <button>Download SRS</button>
 </a> -->
-<a href="Software-Requirement-Specification-pdf-Preview.md" target="_blank">
-  View SRS
-</a>
+[View SRS PDF](resources/documents/Academic_Activity_Management_System_SRS.pdf)
+
 
 ## 1. Introduction <a name="introduction"></a>
 ### 1.1 Purpose <a name="purpose"></a>
