@@ -40,7 +40,7 @@
 --- -->
 To download the SRS, click the button below. This will download the Software Requirements Specification (SRS) document in PDF format.
 <br>
-<a href="assets/documents/Academic_Activity_Management_System_SRS.pdf" download>
+<a href="resources/documents/Academic_Activity_Management_System_SRS.pdf">
   <button>Download SRS</button>
 </a>
 ## 1. Introduction <a name="introduction"></a>
