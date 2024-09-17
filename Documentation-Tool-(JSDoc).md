@@ -4,7 +4,7 @@ Snigdha Rahman
 
 # Introduction
 ***
-What is JSDoc?
+### What is JSDoc?
 JSDoc is a tool used to generate documentation from JavaScript source code comments. It helps developers write documentation in the form of structured comments within their code. JSDoc annotations provide metadata about the code, like type information, descriptions, and usage patterns, that tools can then use to generate a rich API documentation.
 
 # Installation
@@ -31,5 +31,5 @@ JSDoc is a tool used to generate documentation from JavaScript source code comme
 4. Generate Documentation:
     bash
      - npx jsdoc example.js
-     
+
 5. View Documentation: Open out/index.html in a browser.
