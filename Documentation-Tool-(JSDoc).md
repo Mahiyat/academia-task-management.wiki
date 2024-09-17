@@ -66,5 +66,4 @@ Over time, the code and its documentation may diverge if developers fail to upda
 For developers unfamiliar with JSDoc syntax and conventions, there may be a learning curve to effectively use and understand the documentation.
 
 * **Limited in Dynamic Codebases:**
-
 In some JavaScript projects with highly dynamic code (e.g., extensive use of eval, dynamic properties, or metaprogramming), JSDoc annotations may not capture all runtime behaviors accurately.
