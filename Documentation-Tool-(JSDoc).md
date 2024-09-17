@@ -33,3 +33,17 @@ JSDoc is a tool used to generate documentation from JavaScript source code comme
      - npx jsdoc example.js
 
 5. View Documentation: Open out/index.html in a browser.
+
+## will be added
+
+# Advantages and Disadvatages
+| Advantages   | Disadvantages  | 
+|--------------|----------------|	
+|Improves code readability|	Requires manual effort|
+|Automatic documentation generation	|Can lead to redundancy|
+|Type annotations reduce errors|	Documentation drift over time|
+|Clear API design	|Not a substitute for testing|
+|Enhanced team collaboration|	Steep learning curve for beginners|
+|IDE integration	|Limited in dynamic codebases|
+|Simple to implement	|Requires consistency in teams|
+|Improves code maintenance	|Adds tooling dependencies|
