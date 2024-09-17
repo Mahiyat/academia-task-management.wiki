@@ -7,7 +7,6 @@
 
 # Decision Needed
 * Decision about architectural pattern for SWE project
-* Decision about database schema
 
 # General Items
 * Present discussions on architectural pattern to choose a pattern for SWE project.
