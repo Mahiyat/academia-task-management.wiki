@@ -34,16 +34,37 @@ JSDoc is a tool used to generate documentation from JavaScript source code comme
 
 5. View Documentation: Open out/index.html in a browser.
 
-## will be added
+# Usage
+***
+will be added
 
-# Advantages and Disadvatages
-| Advantages   | Disadvantages  | 
-|--------------|----------------|	
-|Improves code readability|	Requires manual effort|
-|Automatic documentation generation	|Can lead to redundancy|
-|Type annotations reduce errors|	Documentation drift over time|
-|Clear API design	|Not a substitute for testing|
-|Enhanced team collaboration|	Steep learning curve for beginners|
-|IDE integration	|Limited in dynamic codebases|
-|Simple to implement	|Requires consistency in teams|
-|Improves code maintenance	|Adds tooling dependencies|
+# Advantages and Disadvantages of Storybook
+***
+## Advantages:
+
+* **Automatic Documentation Generation:**
+JSDoc tools can automatically generate HTML documentation from comments, making it easier to maintain up-to-date documentation for complex codebases.
+
+* **Supports IDE Integration:**
+Many IDEs (e.g., Visual Studio Code, WebStorm) can interpret JSDoc comments to provide better code hints, autocompletion, and tooltips, improving the coding experience.
+
+* **Self-Documentation:**
+JSDoc allows developers to embed documentation directly within the code. This makes the code self-documenting, providing details about functions, parameters, return types, and more.
+
+* **Type Annotations:**
+By specifying parameter and return types, JSDoc helps developers catch type-related errors early, especially when used in conjunction with type checkers like TypeScript or Flow.
+
+## Disadvantage:
+
+* **Redundancy with Self-Documenting Code:**
+If the code is well-written with meaningful variable names and structures, some developers may feel that JSDoc comments introduce redundancy by restating obvious details, leading to bloated code.
+
+* **Outdated or misleading documentation**
+Over time, the code and its documentation may diverge if developers fail to update the JSDoc comments alongside code changes. This can lead to outdated or misleading documentation.
+
+* **Learning Curve for New Developers:**
+For developers unfamiliar with JSDoc syntax and conventions, there may be a learning curve to effectively use and understand the documentation.
+
+* **Limited in Dynamic Codebases:**
+
+In some JavaScript projects with highly dynamic code (e.g., extensive use of eval, dynamic properties, or metaprogramming), JSDoc annotations may not capture all runtime behaviors accurately.
