@@ -36,7 +36,113 @@ JSDoc is a tool used to generate documentation from JavaScript source code comme
 
 # Usage
 ***
-will be added
+1. **Documenting Functions**
+ JSDoc helps document function parameters, return values, and descriptions, improving code readability.
+
+     ```javascript
+     /**
+     * Adds two numbers.
+     * 
+     * @param {number} a - The first number.
+     * @param {number} b - The second number.
+     * @returns {number} The sum of a and b.
+     */
+     function add(a, b) {
+     return a + b;
+     }
+     ```
+
+2. **Documenting Classes**
+JSDoc can be used to document class definitions and their methods, including constructors.
+
+```javascript
+/**
+ * Represents a person.
+ * 
+ * @class
+ */
+class Person {
+    /**
+     * Creates a person object.
+     * 
+     * @param {string} name - The person's name.
+     * @param {number} age - The person's age.
+     */
+    constructor(name, age) {
+        this.name = name;
+        this.age = age;
+    }
+}
+```
+3. **Documenting Objects and Properties**
+One can describe objects and their properties with JSDoc annotations.
+
+```javascript
+
+/**
+ * Represents a car object.
+ * 
+ * @typedef {Object} Car
+ * @property {string} make - The manufacturer.
+ * @property {string} model - The model name.
+ * @property {number} year - The year of production.
+ */
+
+ /**
+  * Displays information about a car.
+  * 
+  * @param {Car} car - The car object.
+  */
+function showCarInfo(car) {
+    console.log(`${car.make} ${car.model}, ${car.year}`);
+}
+```
+
+4. **Documenting Asynchronous Functions**
+Mark async functions with JSDoc annotations to clarify their behavior.
+
+```javascript
+/**
+ * Fetches data from an API.
+ * 
+ * @async
+ * @returns {Promise<Object>} The fetched data.
+ */
+async function fetchData() {
+    const response = await fetch('https://api.example.com/data');
+    return response.json();
+}
+```
+
+5. **Documenting Callbacks**
+One can document callback functions using the @callback tag.
+
+```javascript
+
+/**
+ * A callback function for processing results.
+ * 
+ * @callback resultCallback
+ * @param {string} result - The result string.
+ */
+
+/**
+ * Executes a task and calls a callback with the result.
+ * 
+ * @param {resultCallback} callback - The callback function.
+ */
+function executeTask(callback) {
+    const result = "Task completed";
+    callback(result);
+}
+```
+
+6. **Generating Documentation**
+Once JSDoc comments have written, one can use the JSDoc tool to generate HTML documentation from  JavaScript files:
+
+bash
+- npx jsdoc your-file.js
+
 
 # Advantages and Disadvantages of Storybook
 ***
