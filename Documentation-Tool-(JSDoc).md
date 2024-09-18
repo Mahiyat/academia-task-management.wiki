@@ -114,30 +114,7 @@ async function fetchData() {
 }
 ```
 
-5. **Documenting Callbacks**
-One can document callback functions using the @callback tag.
-
-```javascript
-
-/**
- * A callback function for processing results.
- * 
- * @callback resultCallback
- * @param {string} result - The result string.
- */
-
-/**
- * Executes a task and calls a callback with the result.
- * 
- * @param {resultCallback} callback - The callback function.
- */
-function executeTask(callback) {
-    const result = "Task completed";
-    callback(result);
-}
-```
-
-6. **Generating Documentation**
+5. **Generating Documentation**
 Once JSDoc comments have written, one can use the JSDoc tool to generate HTML documentation from  JavaScript files:
 
 bash
