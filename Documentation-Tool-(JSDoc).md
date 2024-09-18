@@ -116,9 +116,8 @@ async function fetchData() {
 
 5. **Generating Documentation**
 Once JSDoc comments have written, one can use the JSDoc tool to generate HTML documentation from  JavaScript files:
-
-bash
-- npx jsdoc your-file.js
+     bash
+     - npx jsdoc your-file.js
 
 
 # Advantages and Disadvantages of Storybook
