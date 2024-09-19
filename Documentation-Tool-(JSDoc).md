@@ -127,6 +127,7 @@ Once JSDoc comments have written, one can use the JSDoc tool to generate HTML do
 **Function**
 ***
 [[resources/images/ed3eeaf6-9d27-4f3e-b8c9-472e70234008.jpeg]]
+
 **Classes**
 ***
 [[resources/images/f51501f3-a6f1-4e07-bf39-eb5e5fda7a07.jpeg]]
@@ -134,9 +135,11 @@ Once JSDoc comments have written, one can use the JSDoc tool to generate HTML do
 **Objects**
 ***
 [[resources/images/b569ac16-2de9-4b95-9ac9-a3b6289933d3.jpeg]]
+
 **Asynchronous Functions**
 ***
 [[resources/images/c1505ba9-c717-4fbf-b202-c0317716a4a7.jpeg]]
+
 # Advantages and Disadvantages of Storybook
 ***
 ## Advantages:
