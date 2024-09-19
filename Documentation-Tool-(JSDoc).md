@@ -52,9 +52,6 @@ JSDoc is a tool used to generate documentation from JavaScript source code comme
      }
      ```
 
-     Output:
-  [[resources/images/ed3eeaf6-9d27-4f3e-b8c9-472e70234008.jpeg]]
-
 2. **Documenting Classes**
 JSDoc can be used to document class definitions and their methods, including constructors.
 
@@ -78,8 +75,6 @@ class Person {
 }
 ```
 
-Output:
-     [[resources/images/f51501f3-a6f1-4e07-bf39-eb5e5fda7a07.jpeg]]
 3. **Documenting Objects and Properties**
 One can describe objects and their properties with JSDoc annotations.
 
@@ -104,8 +99,6 @@ function showCarInfo(car) {
 }
 ```
 
-Output:
-[[resources/images/b569ac16-2de9-4b95-9ac9-a3b6289933d3.jpeg]]
 
 4. **Documenting Asynchronous Functions**
 Mark async functions with JSDoc annotations to clarify their behavior.
@@ -123,15 +116,20 @@ async function fetchData() {
 }
 ```
 
-Output:
-[[resources/images/c1505ba9-c717-4fbf-b202-c0317716a4a7.jpeg]]
-
 5. **Generating Documentation**
 Once JSDoc comments have written, one can use the JSDoc tool to generate HTML documentation from  JavaScript files:
      bash
      - npm jsdoc your-file.js
 
-
+6. **Outputs**
+    **Function**
+  [[resources/images/ed3eeaf6-9d27-4f3e-b8c9-472e70234008.jpeg]]
+    **Classes**
+    [[resources/images/f51501f3-a6f1-4e07-bf39-eb5e5fda7a07.jpeg]]
+    **Objects**
+    [[resources/images/b569ac16-2de9-4b95-9ac9-a3b6289933d3.jpeg]]
+    **Asynchronous Functions**
+    [[resources/images/c1505ba9-c717-4fbf-b202-c0317716a4a7.jpeg]]
 # Advantages and Disadvantages of Storybook
 ***
 ## Advantages:
