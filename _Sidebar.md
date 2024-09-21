@@ -1,0 +1,1 @@
+[Coding Standard](https://github.com/Mahiyat/academia-task-management/blob/main/resources/documents/Coding_Standard.pdf)
