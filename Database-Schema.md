@@ -3,6 +3,7 @@
 ## Authors
 Mahiyat Tanzim, Snigdha Rahman, S.I.M. Adnan, Taufiq Islam, Md. Soad Anam, Abrar Hameem
 
+## Description
 ![Database Schema Diagram](resources/images/academia_db_schema.png)
 
 A database schema visually represents the relationships between different tables in a database. The relationship between the tables as shown in the figure are described below:
