@@ -19,7 +19,7 @@ Mahiyat Tanzim(MT), Taufiq Islam(TI), S.I.M Adnan(SIA), Snigdha Rahman(SR), Abra
 ***
 | Action    | Member    | Deadline  |
 |-----------|-----------|-----------|
-| Unit testing tools(exploring)| MT, SIA, SA| 13-10-24 |
+| Unit testing tools(exploring)| MT, SIA, SR | 13-10-24 |
 | Integration testing tools (exploring) | AH, TI, SA | 13-10-24 |
 
 
