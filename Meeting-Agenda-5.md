@@ -1,8 +1,8 @@
 # Date/Location
-15-October-2024 at 7:00 pm, Online(Platform: Discord)
+15-October-2024 at 12:00 pm, Online(Platform: Discord)
 
 # Information Updates/Reminders
-* Final decision to be taken by 7.40pm
+* Final decision to be taken by 12.40pm
 
 # Decision Needed
 * Decision about finalizing Unit Testing Tool for SWE project
