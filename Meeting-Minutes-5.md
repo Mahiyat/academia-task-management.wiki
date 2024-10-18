@@ -7,7 +7,7 @@
 ***
 Mahiyat Tanzim(MT), Taufiq Islam(TI), S.I.M Adnan(SIA), Abrar Hameem(AH)<br>
 **Meeting Chair:** SR<br>
-**Meeting Minutes Recorder:** AH
+**Meeting Minutes Recorder:** Abrar Hameem(AH)<br>
 
 
 # Decisions
