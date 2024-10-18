@@ -6,7 +6,7 @@
 # Attendees: 
 ***
 Mahiyat Tanzim(MT), Taufiq Islam(TI), S.I.M Adnan(SIA), Abrar Hameem(AH)<br>
-**Meeting Chair:** SR<br>
+**Meeting Chair:** Snigdha Rahman<br>
 **Meeting Minutes Recorder:** Abrar Hameem(AH)<br>
 
 
