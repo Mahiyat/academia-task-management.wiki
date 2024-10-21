@@ -391,5 +391,5 @@ Then we run the tests with:
 yarn test
 ```
 
-This is the result after running the tests:
+This is the result after running the tests:<br>
 ![Mocha MVC Test Output](resources/images/mocha_test_result.png)
