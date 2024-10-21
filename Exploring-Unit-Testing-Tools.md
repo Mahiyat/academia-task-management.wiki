@@ -169,7 +169,7 @@ yarn test
 ```
 
 ### Expected Output:
-If all tests pass, you should see output like this:
+If all tests pass, you should see output like this:<br>
 ![Mocha Test Output](resources/images/mocha_test_ouput.png)
 
 ## Jest:
@@ -413,7 +413,7 @@ yarn run cypress run
 User Interface:
 ![Cypress UI Test Output](resources/images/cypress_test_output_ui.png)
 
-Terminal:
+Terminal:<br>
 ![Cypress Terminal Test Output Part 1](resources/images/cypress_test_output_terminal1.png)
 ![Cypress Terminal Test Output Part 2](resources/images/cypress_test_output_terminal2.png)
 
