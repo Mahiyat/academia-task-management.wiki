@@ -157,14 +157,14 @@ Once the workflow runs, the logs will show whether each step passed or failed. T
 - **Screenshot of logs for a successful build**:
   - This is a successful workflow run showing all steps (Checkout, Setup Node.js, Install, Lint, Test) as passed.
 
-  [[resources/images/github_actions_success.jpeg]]
+  [[resources/images/github_actions_success.png]]
 
 ### **Failure Case Example**:
 
 - **Screenshot of logs for a failed build**:
   - This is a failure workflow showing a failure case (failed linting) and how the logs indicate the error.
 
-  [[resources/images/github_actions_failure.jpeg]]
+  [[resources/images/github_actions_failure.png]]
 
 ---
 
