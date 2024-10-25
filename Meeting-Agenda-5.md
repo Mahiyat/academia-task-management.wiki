@@ -3,6 +3,7 @@
 
 # Information Updates/Reminders
 * Final decision to be taken by 12.40pm
+* In decisions add a point about setting up the project repository by integrating coding standard, documentation tool, unit testing tool.
 
 # Decision Needed
 * Decision about finalizing Unit Testing Tool for SWE project
